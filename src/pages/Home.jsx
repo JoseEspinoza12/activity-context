@@ -1,7 +1,6 @@
 import React, { useContext, useState } from "react";
 import { UserContext } from "../contexts/UserContext";
 
-// Configuración de la API (RECUERDA REEMPLAZAR [TU_MOCKAPI_ID])
 const USER_API_URL = "https://6900561cff8d792314b96785.mockapi.io/users/1"; 
 const MOCK_USERNAME = "juan.perez@gmail.com"; 
 const MOCK_PASSWORD = "12345678";
@@ -14,7 +13,6 @@ const Home = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  // ... (handleLogin y handleLogout sin cambios en la lógica) ...
   const handleLogin = async (e) => {
     e.preventDefault();
     setLoading(true);
@@ -49,7 +47,6 @@ const Home = () => {
     setUsername('');
     setPassword('');
   };
-  // ... (handleLogin y handleLogout sin cambios en la lógica) ...
 
 
   return (

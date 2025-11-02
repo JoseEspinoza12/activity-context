@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import AppRouter from "./routes/AppRouter";
 import { UserContext } from "./contexts/UserContext";
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 
 const App = () => {
